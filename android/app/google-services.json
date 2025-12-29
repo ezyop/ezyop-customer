@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "486316672137",
+    "firebase_url": "https://ezyop-42bba-default-rtdb.firebaseio.com",
+    "project_id": "ezyop-42bba",
+    "storage_bucket": "ezyop-42bba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486316672137:android:b8364848c97d5c7c9bb258",
+        "android_client_info": {
+          "package_name": "com.ezyop.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClUdLfGNh2bqcfz4ztQ_HVJV4aBNH4_ps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486316672137:android:7f11fb1302feb9bb9bb258",
+        "android_client_info": {
+          "package_name": "com.ezyop.doctor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClUdLfGNh2bqcfz4ztQ_HVJV4aBNH4_ps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486316672137:android:36c0d6b7854e33739bb258",
+        "android_client_info": {
+          "package_name": "com.ezyop.lab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClUdLfGNh2bqcfz4ztQ_HVJV4aBNH4_ps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486316672137:android:892f011cd8653a749bb258",
+        "android_client_info": {
+          "package_name": "com.ezyop.partner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClUdLfGNh2bqcfz4ztQ_HVJV4aBNH4_ps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486316672137:android:eab33de5a636accb9bb258",
+        "android_client_info": {
+          "package_name": "com.ezyop.vendor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClUdLfGNh2bqcfz4ztQ_HVJV4aBNH4_ps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
